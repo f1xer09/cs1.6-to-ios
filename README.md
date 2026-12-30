@@ -150,4 +150,4 @@ The upstream commits used by CI are pinned in the workflow file.
 - [ReGameDLL_CS](https://github.com/rehlds/ReGameDLL_CS) (GPL-3.0), [YaPB](https://github.com/yapb/yapb) (MIT), [SDL](https://libsdl.org) (zlib).
 
 Code in this repository is GPL-3.0. Counter-Strike and Half-Life are trademarks of Valve Corporation.
-This project is not affiliated with or endorsed by Valve. Use it with a copy of the game you own.
+This project is not affiliated with or endorsed by Valve. Use it with a copy of the game you aown.
